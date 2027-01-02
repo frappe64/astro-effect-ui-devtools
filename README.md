@@ -71,7 +71,7 @@ pnpm check
 pnpm test
 ```
 
-The tests build the package, run it in a small Astro site and open that in Google Chrome. Tested with Astro 7.5.3 and Effect 4.2.2.
+The tests build the package, run it in a small Astro site and open that in Google Chrome. Tested with Astro 7.5.8 and Effect 4.2.3.
 
 ## License
 

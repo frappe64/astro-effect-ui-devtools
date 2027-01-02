@@ -7,6 +7,7 @@ minimumReleaseAgeExclude:
   - "@astrojs/runtime@0.1.9"
   - "@astrojs/vite-plugin-astro@0.1.10"
   - astro@7.5.8
+  - "@opsydyn/astro-effect-ui@1.0.0-next.8"
 overrides:
   vite@*: "catalog:"
   vitest@*: "catalog:"
